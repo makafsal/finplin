@@ -25,8 +25,8 @@ export default defineConfig({
         name: "FinPlin",
         short_name: "FinPlin",
         description: "Manage your monthly budget",
-        theme_color: "#ffffff",
-        background_color: "#ffffff",
+        theme_color: "#161616",
+        background_color: "#161616",
         display: "standalone",
         start_url: "/",
         icons: [
